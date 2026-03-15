@@ -1,0 +1,49 @@
+@page "/admin/borrow-status"
+@inject GalleryDataAccess.Interfaces.IBorrowService BorrowService
+@inject SP26_PRN222.Services.UserSessionState SessionState
+@inject NavigationManager NavigationManager
+
+<PageTitle>Borrow Status</PageTitle>
+
+<h2>Borrowing Status</h2>
+
+<table class="table table-striped table-bordered">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Student</th>
+            <th>Book</th>
+            <th>Borrow Date</th>
+            <th>Return Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var record in records)
+        {
+            <tr>
+                <td>@record.Id</td>
+                <td>@record.User?.FullName</td>
+                <td>@record.Book?.Title</td>
+                <td>@record.BorrowDate.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")</td>
+                <td>@(record.ReturnDate.HasValue ? record.ReturnDate.Value.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss") : "--")</td>
+                <td>@(record.Returned ? "Returned" : "Borrowing")</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<GalleryBusiness.Entities.BorrowRecord> records = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!SessionState.IsAuthenticated || SessionState.CurrentUser?.Role != GalleryBusiness.Data.AppDbContext.AdminRole)
+        {
+            NavigationManager.NavigateTo("/login");
+            return;
+        }
+
+        records = await BorrowService.GetBorrowStatusAsync();
+    }
+}

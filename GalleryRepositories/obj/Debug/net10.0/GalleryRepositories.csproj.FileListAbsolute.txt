@@ -1,0 +1,15 @@
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\bin\Debug\net10.0\GalleryRepositories.deps.json
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\bin\Debug\net10.0\GalleryRepositories.dll
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\bin\Debug\net10.0\GalleryRepositories.pdb
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\bin\Debug\net10.0\GalleryBusiness.dll
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\bin\Debug\net10.0\GalleryBusiness.pdb
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.csproj.AssemblyReference.cache
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.GeneratedMSBuildEditorConfig.editorconfig
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.AssemblyInfoInputs.cache
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.AssemblyInfo.cs
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.csproj.CoreCompileInputs.cache
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryR.3B8E7E3A.Up2Date
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.dll
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\refint\GalleryRepositories.dll
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\GalleryRepositories.pdb
+D:\PRN222\-Library-Borrowing-and-Returning-Management-PRN222\GalleryRepositories\obj\Debug\net10.0\ref\GalleryRepositories.dll

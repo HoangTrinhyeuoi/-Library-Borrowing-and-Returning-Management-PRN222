@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\gallerybusiness\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|solutionrelative:gallerybusiness\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\gallerybusiness\\migrations\\20260315175800_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|solutionrelative:gallerybusiness\\migrations\\20260315175800_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\sp26_prn222\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|solutionrelative:sp26_prn222\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\sp26_prn222\\components\\pages\\admin\\borrowstatus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|solutionrelative:sp26_prn222\\components\\pages\\admin\\borrowstatus.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\sp26_prn222\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|solutionrelative:sp26_prn222\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\sp26_prn222\\components\\pages\\student\\myborrowedbooks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|solutionrelative:sp26_prn222\\components\\pages\\student\\myborrowedbooks.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40A82874-A185-4AAB-8D91-2839E9C83291}|GalleryDataAccess\\GalleryDataAccess.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\gallerydataaccess\\services\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40A82874-A185-4AAB-8D91-2839E9C83291}|GalleryDataAccess\\GalleryDataAccess.csproj|solutionrelative:gallerydataaccess\\services\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40A82874-A185-4AAB-8D91-2839E9C83291}|GalleryDataAccess\\GalleryDataAccess.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\gallerydataaccess\\interfaces\\iborrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40A82874-A185-4AAB-8D91-2839E9C83291}|GalleryDataAccess\\GalleryDataAccess.csproj|solutionrelative:gallerydataaccess\\interfaces\\iborrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40ADB5C3-0654-4DC8-835A-35A24829583B}|GalleryRepositories\\GalleryRepositories.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\galleryrepositories\\implementations\\borrowrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40ADB5C3-0654-4DC8-835A-35A24829583B}|GalleryRepositories\\GalleryRepositories.csproj|solutionrelative:galleryrepositories\\implementations\\borrowrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40ADB5C3-0654-4DC8-835A-35A24829583B}|GalleryRepositories\\GalleryRepositories.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\galleryrepositories\\interfaces\\iborrowrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40ADB5C3-0654-4DC8-835A-35A24829583B}|GalleryRepositories\\GalleryRepositories.csproj|solutionrelative:galleryrepositories\\interfaces\\iborrowrecordrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\gallerybusiness\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|solutionrelative:gallerybusiness\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\gallerybusiness\\entities\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B86E95-FF29-43D5-96DA-20D11EABD3AC}|GalleryBusiness\\GalleryBusiness.csproj|solutionrelative:gallerybusiness\\entities\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|d:\\prn222\\-library-borrowing-and-returning-management-prn222\\sp26_prn222\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BA75307A-F089-4B53-8F09-C492E406D7F2}|SP26_PRN222\\SP26_PRN222.csproj|solutionrelative:sp26_prn222\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "GalleryBusiness\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "GalleryBusiness\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:04:24.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260315175800_InitialCreate.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Migrations\\20260315175800_InitialCreate.cs",
+              "RelativeDocumentMoniker": "GalleryBusiness\\Migrations\\20260315175800_InitialCreate.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Migrations\\20260315175800_InitialCreate.cs",
+              "RelativeToolTip": "GalleryBusiness\\Migrations\\20260315175800_InitialCreate.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:04:20.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Program.cs",
+              "RelativeDocumentMoniker": "SP26_PRN222\\Program.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Program.cs",
+              "RelativeToolTip": "SP26_PRN222\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAASwBkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:55:20.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BorrowStatus.razor",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\Pages\\Admin\\BorrowStatus.razor",
+              "RelativeDocumentMoniker": "SP26_PRN222\\Components\\Pages\\Admin\\BorrowStatus.razor",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\Pages\\Admin\\BorrowStatus.razor",
+              "RelativeToolTip": "SP26_PRN222\\Components\\Pages\\Admin\\BorrowStatus.razor",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T17:53:42.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyBorrowedBooks.razor",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\Pages\\Student\\MyBorrowedBooks.razor",
+              "RelativeDocumentMoniker": "SP26_PRN222\\Components\\Pages\\Student\\MyBorrowedBooks.razor",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\Pages\\Student\\MyBorrowedBooks.razor",
+              "RelativeToolTip": "SP26_PRN222\\Components\\Pages\\Student\\MyBorrowedBooks.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T17:53:28.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IBorrowService.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryDataAccess\\Interfaces\\IBorrowService.cs",
+              "RelativeDocumentMoniker": "GalleryDataAccess\\Interfaces\\IBorrowService.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryDataAccess\\Interfaces\\IBorrowService.cs",
+              "RelativeToolTip": "GalleryDataAccess\\Interfaces\\IBorrowService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:53:13.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BorrowRecordRepository.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryRepositories\\Implementations\\BorrowRecordRepository.cs",
+              "RelativeDocumentMoniker": "GalleryRepositories\\Implementations\\BorrowRecordRepository.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryRepositories\\Implementations\\BorrowRecordRepository.cs",
+              "RelativeToolTip": "GalleryRepositories\\Implementations\\BorrowRecordRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAMwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:53:07.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IBorrowRecordRepository.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryRepositories\\Interfaces\\IBorrowRecordRepository.cs",
+              "RelativeDocumentMoniker": "GalleryRepositories\\Interfaces\\IBorrowRecordRepository.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryRepositories\\Interfaces\\IBorrowRecordRepository.cs",
+              "RelativeToolTip": "GalleryRepositories\\Interfaces\\IBorrowRecordRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:53:03.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "SP26_PRN222\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "SP26_PRN222\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABIAAAAAAAAAAAAlwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T17:47:40.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "GalleryBusiness\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "GalleryBusiness\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAlwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:52:54.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BorrowService.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryDataAccess\\Services\\BorrowService.cs",
+              "RelativeDocumentMoniker": "GalleryDataAccess\\Services\\BorrowService.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryDataAccess\\Services\\BorrowService.cs",
+              "RelativeToolTip": "GalleryDataAccess\\Services\\BorrowService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAowAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:47:25.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Entities\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "GalleryBusiness\\Entities\\BorrowRecord.cs",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\GalleryBusiness\\Entities\\BorrowRecord.cs",
+              "RelativeToolTip": "GalleryBusiness\\Entities\\BorrowRecord.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAvwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:52:49.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\App.razor",
+              "RelativeDocumentMoniker": "SP26_PRN222\\Components\\App.razor",
+              "ToolTip": "D:\\PRN222\\-Library-Borrowing-and-Returning-Management-PRN222\\SP26_PRN222\\Components\\App.razor",
+              "RelativeToolTip": "SP26_PRN222\\Components\\App.razor",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAMwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-15T17:43:27.094Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

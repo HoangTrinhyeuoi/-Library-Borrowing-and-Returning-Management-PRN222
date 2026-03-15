@@ -1,0 +1,88 @@
+﻿@implements IDisposable
+@inject SP26_PRN222.Services.UserSessionState SessionState
+@inject GalleryDataAccess.Interfaces.IAuthService AuthService
+@inject NavigationManager NavigationManager
+
+<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">SP26_PRN222</a>
+    </div>
+</div>
+
+<input type="checkbox" title="Navigation menu" class="navbar-toggler" />
+
+<div class="nav-scrollable" onclick="document.querySelector('.navbar-toggler').click()">
+    <nav class="nav flex-column">
+        @if (!SessionState.IsAuthenticated)
+        {
+            <div class="nav-item px-3">
+                <NavLink class="nav-link" href="login">
+                    Login
+                </NavLink>
+            </div>
+        }
+        else if (SessionState.CurrentUser?.Role == GalleryBusiness.Data.AppDbContext.StudentRole)
+        {
+            <div class="nav-item px-3">
+                <NavLink class="nav-link" href="student/search-books">
+                    Search Books
+                </NavLink>
+            </div>
+            <div class="nav-item px-3">
+                <NavLink class="nav-link" href="student/my-borrowed-books">
+                    My Borrowed Books
+                </NavLink>
+            </div>
+            <div class="nav-item px-3 text-light small">
+                @SessionState.CurrentUser?.FullName (Student)
+            </div>
+            <div class="nav-item px-3">
+                <button class="btn btn-sm btn-outline-light" @onclick="Logout">Logout</button>
+            </div>
+        }
+        else if (SessionState.CurrentUser?.Role == GalleryBusiness.Data.AppDbContext.AdminRole)
+        {
+            <div class="nav-item px-3">
+                <NavLink class="nav-link" href="admin/books">
+                    Manage Books
+                </NavLink>
+            </div>
+            <div class="nav-item px-3">
+                <NavLink class="nav-link" href="admin/borrow-status">
+                    Borrow Status
+                </NavLink>
+            </div>
+            <div class="nav-item px-3 text-light small">
+                @SessionState.CurrentUser?.FullName (Admin)
+            </div>
+            <div class="nav-item px-3">
+                <button class="btn btn-sm btn-outline-light" @onclick="Logout">Logout</button>
+            </div>
+        }
+    </nav>
+</div>
+
+@code {
+    protected override void OnInitialized()
+    {
+        SessionState.OnChange += HandleStateChange;
+    }
+
+    private async Task Logout()
+    {
+        await AuthService.LogoutAsync(SessionState.SessionId);
+        SessionState.Clear();
+        NavigationManager.NavigateTo("/login");
+    }
+
+    private void HandleStateChange()
+    {
+        InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose()
+    {
+        SessionState.OnChange -= HandleStateChange;
+    }
+}
+

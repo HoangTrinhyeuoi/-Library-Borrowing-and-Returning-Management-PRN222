@@ -1,0 +1,118 @@
+@page "/student/search-books"
+@inject GalleryDataAccess.Interfaces.IBookService BookService
+@inject GalleryDataAccess.Interfaces.IBorrowService BorrowService
+@inject SP26_PRN222.Services.UserSessionState SessionState
+@inject NavigationManager NavigationManager
+
+<PageTitle>Search Books</PageTitle>
+
+<h2>Book Search</h2>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <div class="row g-3">
+            <div class="col-md-4">
+                <label class="form-label">Title</label>
+                <input class="form-control" @bind="title" />
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Author</label>
+                <input class="form-control" @bind="author" />
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Category</label>
+                <input class="form-control" @bind="category" />
+            </div>
+        </div>
+        <div class="mt-3 d-flex gap-2">
+            <button class="btn btn-primary" @onclick="LoadBooks">Search</button>
+            <button class="btn btn-outline-secondary" @onclick="ResetFilters">Reset</button>
+        </div>
+    </div>
+</div>
+
+@if (!string.IsNullOrWhiteSpace(message))
+{
+    <div class="alert @(isError ? "alert-danger" : "alert-info")">@message</div>
+}
+
+@if (books.Count > 0)
+{
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Category</th>
+                <th>ISBN</th>
+                <th>Quantity</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var book in books)
+            {
+                <tr>
+                    <td>@book.Title</td>
+                    <td>@book.Author</td>
+                    <td>@book.Category</td>
+                    <td>@book.ISBN</td>
+                    <td>@book.Quantity</td>
+                    <td>
+                        <button class="btn btn-sm btn-success"
+                                disabled="@(book.Quantity <= 0)"
+                                @onclick="() => BorrowBook(book.Id)">
+                            Borrow
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private string title = string.Empty;
+    private string author = string.Empty;
+    private string category = string.Empty;
+    private string message = string.Empty;
+    private bool isError;
+    private List<GalleryBusiness.Entities.Book> books = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!SessionState.IsAuthenticated || SessionState.CurrentUser?.Role != GalleryBusiness.Data.AppDbContext.StudentRole)
+        {
+            NavigationManager.NavigateTo("/login");
+            return;
+        }
+
+        await LoadBooks();
+    }
+
+    private async Task LoadBooks()
+    {
+        books = await BookService.SearchAsync(title, author, category);
+
+        isError = false;
+        message = books.Count == 0 ? "No books found with current search criteria." : string.Empty;
+    }
+
+    private async Task BorrowBook(int bookId)
+    {
+        var userId = SessionState.CurrentUser?.Id ?? 0;
+        var result = await BorrowService.BorrowBookAsync(userId, bookId);
+
+        isError = !result.IsSuccess;
+        message = result.Message;
+        await LoadBooks();
+    }
+
+    private async Task ResetFilters()
+    {
+        title = string.Empty;
+        author = string.Empty;
+        category = string.Empty;
+        await LoadBooks();
+    }
+}

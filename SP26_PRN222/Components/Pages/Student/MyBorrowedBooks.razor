@@ -1,0 +1,81 @@
+@page "/student/my-borrowed-books"
+@inject GalleryDataAccess.Interfaces.IBorrowService BorrowService
+@inject SP26_PRN222.Services.UserSessionState SessionState
+@inject NavigationManager NavigationManager
+
+<PageTitle>My Borrowed Books</PageTitle>
+
+<h2>My Borrowed Books</h2>
+
+@if (!string.IsNullOrWhiteSpace(message))
+{
+    <div class="alert @(isError ? "alert-danger" : "alert-success")">@message</div>
+}
+
+@if (records.Count == 0)
+{
+    <div class="alert alert-info">You have no borrowed books to return.</div>
+}
+else
+{
+    <table class="table table-striped table-bordered">
+        <thead>
+            <tr>
+                <th>Book</th>
+                <th>Borrow Date</th>
+                <th>Due Date</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var record in records)
+            {
+                <tr>
+                    <td>@record.Book?.Title</td>
+                    <td>@record.BorrowDate.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")</td>
+                    <td>@record.DueDate.ToLocalTime().ToString("yyyy-MM-dd")</td>
+                    <td>
+                        <button class="btn btn-sm btn-warning" @onclick="() => ReturnBook(record.Id)">
+                            Return
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private readonly List<GalleryBusiness.Entities.BorrowRecord> records = new();
+    private string message = string.Empty;
+    private bool isError;
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (!SessionState.IsAuthenticated || SessionState.CurrentUser?.Role != GalleryBusiness.Data.AppDbContext.StudentRole)
+        {
+            NavigationManager.NavigateTo("/login");
+            return;
+        }
+
+        await LoadRecords();
+    }
+
+    private async Task LoadRecords()
+    {
+        records.Clear();
+        var userId = SessionState.CurrentUser?.Id ?? 0;
+        records.AddRange(await BorrowService.GetCurrentBorrowedBooksAsync(userId));
+    }
+
+    private async Task ReturnBook(int borrowRecordId)
+    {
+        var userId = SessionState.CurrentUser?.Id ?? 0;
+        var result = await BorrowService.ReturnBookAsync(userId, borrowRecordId);
+
+        isError = !result.IsSuccess;
+        message = result.Message;
+
+        await LoadRecords();
+    }
+}

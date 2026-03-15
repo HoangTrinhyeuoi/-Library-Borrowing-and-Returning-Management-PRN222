@@ -1,0 +1,36 @@
+﻿@page "/"
+@inject SP26_PRN222.Services.UserSessionState SessionState
+@inject NavigationManager NavigationManager
+
+<PageTitle>Home</PageTitle>
+
+@if (!SessionState.IsAuthenticated)
+{
+	<div class="alert alert-info">You are not logged in. Redirecting to login...</div>
+}
+else
+{
+	<div class="p-4 bg-light border rounded">
+		<h1>Welcome, @SessionState.CurrentUser?.FullName</h1>
+		<p class="mb-0">Role: <strong>@SessionState.CurrentUser?.Role</strong></p>
+	</div>
+}
+
+@code {
+	protected override void OnInitialized()
+	{
+		if (!SessionState.IsAuthenticated)
+		{
+			NavigationManager.NavigateTo("/login");
+			return;
+		}
+
+		if (SessionState.CurrentUser?.Role == GalleryBusiness.Data.AppDbContext.AdminRole)
+		{
+			NavigationManager.NavigateTo("/admin/books");
+			return;
+		}
+
+		NavigationManager.NavigateTo("/student/search-books");
+	}
+}
